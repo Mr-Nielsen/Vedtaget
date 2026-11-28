@@ -1,7 +1,230 @@
 {
- "genereret": "2026-11-21T14:37:24+00:00",
+ "genereret": "2026-11-28T15:28:46+00:00",
  "kilde": "Folketingets Åbne Data (oda.ft.dk)",
  "sager": [
+  {
+   "id": 106092,
+   "afstemningId": 10622,
+   "nummer": "L 43",
+   "type": "Lovforslag",
+   "titel": "Forslag til lov om ændring af lov om midlertidig opholdstilladelse til personer, der er fordrevet fra Ukraine, lov om ændring af lov om en aktiv beskæftigelsesindsats, integrationsloven og forskellige andre love og lov om en aktiv beskæftigelsesindsats. (Begrænsninger i adgangen til ophold for personer fra mindre krigsramte områder i Ukraine og ophævelse af visse særlige vilkår efter Ukrainesærloven).",
+   "titelkort": "Om begrænsninger i adgangen til ophold for personer fra mindre krigsramte områder i Ukraine og ophævelse af visse særlige vilkår efter Ukrainesærloven.",
+   "resume": "Forslaget begrænser adgangen til opholdstilladelser efter Ukrainesærloven for personer, der kommer fra mindre krigsramte områder i Ukraine. Herudover ophæves visse særlige vilkår for fordrevne fra Ukraine, så de i højere grad sidestilles med andre udlændinge. Fordrevne fra Ukraine omfattes bl.a. af arbejdspligten, der som udgangspunkt indebærer op til 37 timers indsats om ugen, og samtidig ophæves særlige muligheder for bl.a. undervisning på ukrainsk eller engelsk og fjernundervisning. \n\nDet foreslås, at dele af forslaget træder i kraft den 1. december 2026, mens den resterende del af forsalget træder i kraft den 1. januar 2027.\n",
+   "dato": "2026-11-26",
+   "url": "https://www.ft.dk/samling/20261/lovforslag/L43/index.htm",
+   "resultat": {
+    "hverken": 0,
+    "for": 100,
+    "imod": 11
+   },
+   "partier": {
+    "S": "for",
+    "SF": "for",
+    "V": "for",
+    "DF": "for",
+    "LA": "for",
+    "M": "for",
+    "KF": "for",
+    "DD": "for",
+    "RV": "for",
+    "BP": "for",
+    "EL": "imod",
+    "ALT": "imod",
+    "UFG": "for"
+   },
+   "partikilde": "konklusion"
+  },
+  {
+   "id": 106752,
+   "afstemningId": 10621,
+   "nummer": "L 104",
+   "type": "Lovforslag",
+   "titel": "Forslag til lov om ændring af lov om energiafgift af mineralolieprodukter m.v. (Lempelse af afgiften på benzin og diesel som motorbrændstof i december 2026).",
+   "titelkort": "Om lempelse af afgiften på benzin og diesel i december 2026.",
+   "resume": "Regeringen (Socialdemokratiet, Socialistisk Folkeparti, Moderaterne og Radikale Venstre) og Dansk Folkeparti har den 12. november 2026 indgået Aftale om skattereform. Det fremgår bl.a. af aftalen, at aftalepartierne er enige om, at afgiften på benzin og diesel lempes midlertidigt med 2 kr. pr. liter (inkl. moms) i 2027. \n\nRegeringen og Dansk Folkeparti har herudover den 13. november 2026 indgået aftale om at lempe afgifterne på benzin og diesel i december 2026 med 2 kr. pr. liter (inkl. moms). Formålet med aftalen er, at afgiftslempelsen skal gælde allerede fra den 1. december 2026. \n\nLovforslaget udmønter aftalen af 13. november 2026 om at lempe afgiften på benzin og diesel i december 2026. Det foreslås at sænke afgiften på benzin og diesel med 2 kr. pr. liter inkl. moms i december 2026. Det indebærer en nedsættelse af afgiften på benzin med 160 øre pr. liter ekskl. moms, og en nedsættelse afgiften på diesel med 160 øre pr. liter ekskl. moms.\n\nDet foreslås, at loven skal træde i kraft den 1. december 2026.\n",
+   "dato": "2026-11-26",
+   "url": "https://www.ft.dk/samling/20261/lovforslag/L104/index.htm",
+   "resultat": {
+    "hverken": 8,
+    "for": 93,
+    "imod": 10
+   },
+   "partier": {
+    "KF": "hverken",
+    "S": "for",
+    "SF": "for",
+    "V": "for",
+    "DF": "for",
+    "LA": "for",
+    "M": "for",
+    "DD": "for",
+    "RV": "for",
+    "BP": "for",
+    "EL": "imod",
+    "ALT": "imod",
+    "UFG": "for"
+   },
+   "partikilde": "konklusion"
+  },
+  {
+   "id": 106050,
+   "afstemningId": 10620,
+   "nummer": "L 39",
+   "type": "Lovforslag",
+   "titel": "Forslag til lov om ændring af selskabsskatteloven, afskrivningsloven, fusionsskatteloven, konkursskatteloven og ligningsloven. (Ophævelse af skattefrihed for visse havne).",
+   "titelkort": "Om ophævelse af skattefrihed for visse havne.",
+   "resume": "Lovforslaget er med enkelte justeringer en genfremsættelse af lovforslag nr. L 126 fra folketingsåret 2025-2026, 1. samling, der bortfaldt som følge af folketingsvalget. Der har ikke været gennemført fornyet offentlig høring. \n\nForslaget har til formål at ophæve den gældende skattefrihed for visse havne. Europa-Kommissionen anser skattefriheden for at udgøre statsstøtte og har på den baggrund anmodet om, at de danske skattefrihedsbestemmelser bliver ophævet. \n\nDet foreslås, at havnene skal overgå til skattepligt. Det foreslås dog samtidig, at havnene kan bevare skattefriheden, hvis de opfylder reglerne i de minimis-forordningen (forordning (EU) nr. 2023/2831). Dermed vil skattefriheden kunne bevares i det omfang, den skattebesparelse, som skattefriheden indebærer, sammen med en eventuel anden de minimis-støtte oppebåret af havnen over en rullende periode på 3 år, ikke overstiger det i forordningen fastsatte de minimis-loft på 300.000 euro (ca. 2,24 mio. kr.). \n\nDer foreslås desuden indført en særlig skattepligtsbestemmelse for statshavne og kommunale havne, herunder kommunale selvstyrehavne, hvorefter havne, der ejes af staten eller en kommune, vil være fuldt skattepligtige efter de almindelige regler for beskatning af selskaber, også selv om havnene ikke er udskilt i en selvstændig skattepligtig enhed. Skattepligten vil skulle gælde, medmindre havnen opfylder betingelserne for skattefrihed efter de minimis-reglerne. \n\nDet foreslås endvidere, at andre havne vil blive omfattet af den gældende skattepligtsbestemmelse i selskabsskatteloven, der passer til deres organisationsform, idet skattepligten også her kun gælder, hvis havnen ikke opfylder betingelserne for skattefrihed efter de minimis-reglerne. \n\nHerudover foreslås det, at ved overgang til skattepligt vil havnens aktiver som hovedregel skulle fastsættes til handelsværdien på overgangstidspunktet. Det foreslås dog, at havnene i forhold til afskrivningsberettigede infrastrukturaktiver, som f.eks. moler, kajanlæg, udgravninger i forbindelse hermed, stenkastninger, bolværk, dokke og kraner, kan vælge at anvende den nedskrevne genanskaffelsesværdi i stedet for handelsværdien. Dette henset til, at det kan være svært at finde en handelsværdi for sådanne aktiver. \n\nDet foreslås, at loven skal træde i kraft den 1. januar 2027, og at de nye regler skal gælde for indkomstår, der påbegyndes den 1. januar 2027 eller senere.\n",
+   "dato": "2026-11-26",
+   "url": "https://www.ft.dk/samling/20261/lovforslag/L39/index.htm",
+   "resultat": {
+    "hverken": 0,
+    "for": 93,
+    "imod": 16
+   },
+   "partier": {
+    "S": "for",
+    "SF": "for",
+    "V": "for",
+    "LA": "for",
+    "M": "for",
+    "KF": "for",
+    "EL": "for",
+    "RV": "for",
+    "ALT": "for",
+    "DF": "imod",
+    "DD": "imod",
+    "UFG": "for"
+   },
+   "partikilde": "konklusion"
+  },
+  {
+   "id": 106054,
+   "afstemningId": 10619,
+   "nummer": "L 38",
+   "type": "Lovforslag",
+   "titel": "Forslag til lov om ændring af opkrævningsloven, registreringsafgiftsloven, skatteforvaltningsloven og forskellige andre love. (Forenkling og harmonisering af regler vedrørende ny opkrævningsløsning for told- og skatteforvaltningen, afskaffelse af ret til at overdrage krav mod told- og skatteforvaltningen m.v.).",
+   "titelkort": "Om forenkling og harmonisering af regler vedrørende ny opkrævningsløsning for told- og skatteforvaltningen m.v.",
+   "resume": "Lovforslaget udmønter dele af aftalen \"Initiativer til effektiv opkrævning og gældsinddrivelse\" i skattevæsenet fra juni 2023. Aftalen er indgået mellem den daværende regering (Socialdemokratiet, Venstre og Moderaterne), Socialistisk Folkeparti, Liberal Alliance, Det Konservative Folke parti, Radikale Venstre og Alternativet. \n\nSom led i udmøntningen af aftalen foreslås der regler, der dels skal styrke opkrævningen på nogle udfordrede områder ved at understøtte en ny opkrævningsløsning for de skatter og afgifter m.v., der ikke længere skal opkræves via systemet SAP38, dels skal skabe et bedre samspil mellem opkrævningen og inddrivelsen af gæld. Det drejer sig bl.a. om præcisering af en række betalingsfrister for motorafgifter m.v., indførelse af adgang til samtidig nummerpladeinddragelse og inddrivelse af motorkrav, udelukkelse af solidarisk hæftelse for rykkergebyrer, lovfæstelse og justering af praksis for udbetaling af rentegodtgørelse og fastholdelse af inddrivelsesrenter i perioden, hvor Skattestyrelsen i forbindelse med henstand tilbagekalder krav fra inddrivelse m.v. \n\nSom led i aftalen fra 2023 og som led i det statslige arbejdsprogram fra juni 2025 foreslås det samtidig at afskaffe muligheden for transport og udlæg i udbetalinger fra Skatteforvaltningen for at fjerne en ressourcetung opgave hos Gældsstyrelsen. Dog vil der fortsat kunne ske transport ved virksomhedsoverdragelser og likvidation af selskaber. \n\nDet foreslås også at indføre regler om, at der i visse tilfælde skal ske genopfyldning af en sikkerhed, som Skatteforvaltningen har afkrævet en virksomhed som følge af risiko for tab. Dette forslag har ikke ophæng i aftalen fra juni 2023, men foreslås indført, fordi virksomheder i mange tilfælde undlader at betale skatter og afgifter, hvorefter Skattestyrelsen må bruge sikkerheden til at dække de ubetalte krav.\n\nDet foreslås, at loven skal træde i kraft den 1. januar 2027.\n",
+   "dato": "2026-11-26",
+   "url": "https://www.ft.dk/samling/20261/lovforslag/L38/index.htm",
+   "resultat": {
+    "hverken": 0,
+    "for": 110,
+    "imod": 0
+   },
+   "partier": {
+    "S": "for",
+    "SF": "for",
+    "V": "for",
+    "DF": "for",
+    "LA": "for",
+    "M": "for",
+    "KF": "for",
+    "EL": "for",
+    "DD": "for",
+    "RV": "for",
+    "ALT": "for",
+    "BP": "for",
+    "UFG": "for"
+   },
+   "partikilde": "konklusion"
+  },
+  {
+   "id": 106056,
+   "afstemningId": 10618,
+   "nummer": "L 37",
+   "type": "Lovforslag",
+   "titel": "Forslag til lov om ændring af lov om spil, selskabsskatteloven og lov om afgifter af spil. (Skærpede regler for markedsføring og udbud af spil, styrket tilsyn med det uregulerede marked og fastlæggelse af kriterier for beregning af bøder, indførelse af forhandlergodkendelse og nyfortolkning af spillehaller i forbindelse med landbaseret udbud af spil og nedsættelse af godtgørelsen ved selskabers overskydende skat).",
+   "titelkort": "Om udmøntning af aftalen Spilpakke 1: Et mere ansvarligt spilmarked.",
+   "resume": "Lovforslaget er med enkelte justeringer en genfremsættelse af lovforslag nr. L 127, folketingsåret 2025-2026, 1. samling. \n\nLovforslaget udmønter dele af ”Aftale om Spilpakke 1 – et mere ansvarligt spilmarked”, som den daværende regering (Socialdemokratiet, Venstre og Moderaterne), Danmarksdemokraterne, Socialistisk Folkeparti, Det Konservative Folkeparti, Enhedslisten, Dansk Folkeparti, Radikale Venstre og Alternativet indgik den 24. oktober 2025. \n\nMed lovforslaget foreslås en række begrænsninger af markedsføringen for pengespil. Det foreslås bl.a., at der ikke må vises reklamer for pengespil på tv og som streaming i forbindelse med transmissioner af livesport, fra 10 minutter før en sportsbegivenhed begynder, til 10 minutter efter sportsbegivenheden slutter, at der indføres et forbud mod reklamer for pengespil på udvalgte fysiske steder, at der ikke må benyttes autoriteter, at der ikke må benyttes personer, som er under 25 år, at indholdet ikke må appellere særligt til børn og unge, og at enhver, der reklamerer for pengespil, kan straffes for overtrædelse af reglerne om markedsføring af spil, herunder samarbejdspartnere og influencere. \n\nHerudover foreslås det at styrke Spillemyndighedens til synsbeføjelser. Det sker ved at udvide området for, hvilke reklameaktiviteter for spil uden tilladelse der kan sanktioneres, ved at indføre hjemmel til at blokere reklamer for visse spil, og ved at Spillemyndigheden får bedre mulighed for at pålægge sanktioner ved overtrædelser af lov om spil. \n\nEndvidere foreslås en modernisering af landbaseret spil, hvor bl.a. forhandlertilladelser erstatter bestyrergodkendelse. \n\nSom led i finansieringen af aftalen foreslås det at nedsætte tillægget til godtgørelsesprocenten for selskabers overskydende skat fra 0,75 procentpoint til 0,2 procentpoint. \n\nDet foreslås, at loven skal træde i kraft den 1. januar 2027, men en række af bestemmelserne vil først have virkning fra henholdsvis den 1. juli 2027 og den 1. oktober 2027. \n",
+   "dato": "2026-11-26",
+   "url": "https://www.ft.dk/samling/20261/lovforslag/L37/index.htm",
+   "resultat": {
+    "hverken": 0,
+    "for": 110,
+    "imod": 1
+   },
+   "partier": {
+    "S": "for",
+    "SF": "for",
+    "V": "for",
+    "DF": "for",
+    "LA": "for",
+    "M": "for",
+    "KF": "for",
+    "EL": "for",
+    "DD": "for",
+    "RV": "for",
+    "ALT": "for",
+    "BP": "for",
+    "UFG": "for"
+   },
+   "partikilde": "konklusion"
+  },
+  {
+   "id": 106094,
+   "afstemningId": 10617,
+   "nummer": "L 16",
+   "type": "Lovforslag",
+   "titel": "Forslag til lov om ændring af taxiloven. (Forlængelse af gyldighedsperioden for tilladelser til sygetransport).",
+   "titelkort": "Om forlængelse af gyldighedsperioden for tilladelser til sygetransport.",
+   "resume": "Forslaget forlæng­er gyldigheden af eksisterende tilladelser til privat sygetransport til og med den 31. december 2027. Baggrunden er, at de fleste af de nuværende tilladelser ellers vil udløbe ved årsskiftet 2026/27.\n\nForslaget er erhvervsrettet og forventes at træde i kraft den 1. januar 2027.",
+   "dato": "2026-11-26",
+   "url": "https://www.ft.dk/samling/20261/lovforslag/L16/index.htm",
+   "resultat": {
+    "hverken": 0,
+    "for": 111,
+    "imod": 0
+   },
+   "partier": {
+    "S": "for",
+    "SF": "for",
+    "V": "for",
+    "DF": "for",
+    "LA": "for",
+    "M": "for",
+    "KF": "for",
+    "EL": "for",
+    "DD": "for",
+    "RV": "for",
+    "ALT": "for",
+    "BP": "for",
+    "UFG": "for"
+   },
+   "partikilde": "konklusion"
+  },
+  {
+   "id": 106073,
+   "afstemningId": 10616,
+   "nummer": "L 66",
+   "type": "Lovforslag",
+   "titel": "Forslag til lov om systematisk gennemgang af udvalgte sager om førtidspension m.v.",
+   "titelkort": "Om systematisk gennemgang af udvalgte sager om førtidspension m.v.",
+   "resume": "Med lovforslaget foreslås det at pålægge kommunerne at gennemgå ca. 5.000 førtidspensionssager i perioden fra den 1. december 2026 til og med den 31. december 2027 for at vurdere, om betingelserne for førtidspension fortsat er opfyldt. \n\nMålgruppen for lovforslaget er førtidspensionister under 60 år på ny ordning (tilkendt fra  den 1. januar 2003), som den 2. april 1968 eller senere er folkeregistreret som førstegangsindrejst i riget fra et land uden for EU/EØS, og som bor i et boligområde udvalgt på baggrund af en række socioøkonomiske kriterier. \n\nFormålet med gennemgangen er at vurdere, om betingelserne for førtidspension fortsat er opfyldt, eller om pensionen skal bevares, gøres hvilende eller frakendes. Pensionisterne skal som udgangspunkt møde til en samtale. Udeblivelse uden rimelig grund kan medføre, at pensionen nedsættes med 1.000 kr. \n\nForslaget gennemfører en politisk aftale mellem Socialdemokratiet, Venstre, Moderaterne, Liberal Alliance, Det Konservative Folkeparti og Dansk Folkeparti. \n\nDet foreslås, at loven træder i kraft den 1. december 2026. ",
+   "dato": "2026-11-24",
+   "url": "https://www.ft.dk/samling/20261/lovforslag/L66/index.htm",
+   "resultat": {
+    "hverken": 0,
+    "for": 93,
+    "imod": 12
+   },
+   "partier": {
+    "S": "for",
+    "SF": "for",
+    "V": "for",
+    "DF": "for",
+    "LA": "for",
+    "M": "for",
+    "KF": "for",
+    "DD": "for",
+    "RV": "for",
+    "BP": "for",
+    "EL": "imod",
+    "ALT": "imod",
+    "UFG": "imod"
+   },
+   "partikilde": "konklusion"
+  },
   {
    "id": 106334,
    "afstemningId": 10615,
